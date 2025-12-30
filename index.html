@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>FitLife Gym</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<!-- Icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+body{font-family:'Poppins',sans-serif;}
+header{
+  background:linear-gradient(to right,#000,#198754);
+  color:white;
+  padding:80px 0;
+}
+.service-card img{
+  height:220px;
+  object-fit:cover;
+}
+.progress{height:25px;}
+.pricing-card{transition:0.3s;}
+.pricing-card:hover{transform:scale(1.05);}
+footer{
+  background:#111;
+  color:white;
+  padding:25px 0;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+<div class="container">
+<a class="navbar-brand fw-bold" href="#">FitLife Gym</a>
+<button class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#menu">
+<span class="navbar-toggler-icon"></span>
+</button>
+<div id="menu" class="collapse navbar-collapse">
+<ul class="navbar-nav ms-auto">
+<li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+<li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+<li class="nav-item"><a class="nav-link" href="#videos">Workouts</a></li>
+<li class="nav-item"><a class="nav-link" href="#goals">Goals</a></li>
+<li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+<li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- HERO -->
+<header id="home" class="text-center mt-5">
+<div class="container">
+<h1 class="display-4 fw-bold">Welcome to FitLife Gym</h1>
+<p class="lead">Train Hard • Stay Strong • Live Healthy</p>
+<a href="#pricing" class="btn btn-light btn-lg mt-3">Join Now</a>
+</div>
+</header>
+
+<!-- SERVICES -->
+<section id="services" class="container my-5">
+<h2 class="text-center fw-bold mb-4">Our Services</h2>
+<div class="row g-4">
+
+<div class="col-md-4">
+<div class="card service-card shadow">
+<img src="https://images.pexels.com/photos/1954524/pexels-photo-1954524.jpeg">
+<div class="card-body">
+<h5>Strength Training</h5>
+<p>Professional muscle-building workouts.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card service-card shadow">
+<img src="https://images.pexels.com/photos/1552242/pexels-photo-1552242.jpeg">
+<div class="card-body">
+<h5>Cardio Training</h5>
+<p>HIIT & endurance cardio sessions.</p>
+</div>
+</div>
+</div>
+
+<div class="col-md-4">
+<div class="card service-card shadow">
+<img src="https://images.pexels.com/photos/3764015/pexels-photo-3764015.jpeg">
+<div class="card-body">
+<h5>Nutrition Guidance</h5>
+<p>Personalized diet & nutrition plans.</p>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- WORKOUT VIDEOS -->
+<section id="videos" class="container my-5">
+<h2 class="text-center fw-bold mb-4">Workout Videos</h2>
+<div class="row g-4">
+
+<div class="col-md-6">
+<div class="card shadow">
+<div class="card-body">
+<h5>Full Body Workout</h5>
+<iframe width="100%" height="315"
+src="https://www.dailymotion.com/embed/video/x8682id"
+allowfullscreen></iframe>
+</div>
+</div>
+</div>
+
+<div class="col-md-6">
+<div class="card shadow">
+<div class="card-body">
+<h5>Cardio & HIIT</h5>
+<iframe width="100%" height="315"
+src="https://www.dailymotion.com/embed/video/x8dyrnr"
+allowfullscreen></iframe>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- FITNESS GOALS -->
+<section id="goals" class="container my-5">
+<h2 class="text-center fw-bold mb-4">Fitness Goals Progress</h2>
+<div class="col-md-8 mx-auto">
+
+<p class="fw-bold">Weight Loss</p>
+<div class="progress mb-4">
+<div class="progress-bar bg-success progress-bar-striped progress-bar-animated" style="width:70%">70%</div>
+</div>
+
+<p class="fw-bold">Muscle Gain</p>
+<div class="progress mb-4">
+<div class="progress-bar bg-primary progress-bar-striped progress-bar-animated" style="width:60%">60%</div>
+</div>
+
+<p class="fw-bold">Cardio Endurance</p>
+<div class="progress mb-4">
+<div class="progress-bar bg-warning progress-bar-striped progress-bar-animated" style="width:80%">80%</div>
+</div>
+
+</div>
+</section>
+
+<!-- MEMBERSHIP PRICING + PAYMENT -->
+<section id="pricing" class="container my-5">
+<h2 class="text-center fw-bold mb-4">Membership Plans</h2>
+<div class="row g-4">
+
+<!-- BASIC -->
+<div class="col-md-4">
+<div class="card pricing-card shadow text-center">
+<div class="card-header bg-dark text-white"><h4>Basic</h4></div>
+<div class="card-body">
+<h2 class="text-success">₹999 / Month</h2>
+<ul class="list-group list-group-flush my-3">
+<li class="list-group-item">Gym Access</li>
+<li class="list-group-item">Cardio Equipment</li>
+<li class="list-group-item">Locker Facility</li>
+</ul>
+<button class="btn btn-success" onclick="pay('Basic',999)">Pay Now</button>
+</div>
+</div>
+</div>
+
+<!-- STANDARD -->
+<div class="col-md-4">
+<div class="card pricing-card shadow text-center border-success">
+<div class="card-header bg-success text-white"><h4>Standard</h4></div>
+<div class="card-body">
+<h2 class="text-success">₹1999 / Month</h2>
+<ul class="list-group list-group-flush my-3">
+<li class="list-group-item">All Basic Features</li>
+<li class="list-group-item">Group Workouts</li>
+<li class="list-group-item">Nutrition Guidance</li>
+</ul>
+<button class="btn btn-success" onclick="pay('Standard',1999)">Pay Now</button>
+</div>
+</div>
+</div>
+
+<!-- PREMIUM -->
+<div class="col-md-4">
+<div class="card pricing-card shadow text-center">
+<div class="card-header bg-dark text-white"><h4>Premium</h4></div>
+<div class="card-body">
+<h2 class="text-success">₹2999 / Month</h2>
+<ul class="list-group list-group-flush my-3">
+<li class="list-group-item">All Standard Features</li>
+<li class="list-group-item">Personal Trainer</li>
+<li class="list-group-item">Custom Diet Plan</li>
+</ul>
+<button class="btn btn-success" onclick="pay('Premium',2999)">Pay Now</button>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="container my-5">
+<h2 class="text-center fw-bold mb-4">Contact Us</h2>
+<form class="row g-3">
+<div class="col-md-6"><input type="text" class="form-control" placeholder="Your Name" required></div>
+<div class="col-md-6"><input type="email" class="form-control" placeholder="Your Email" required></div>
+<div class="col-12"><textarea class="form-control" rows="4" placeholder="Message"></textarea></div>
+<div class="col-12 text-center">
+<button class="btn btn-success btn-lg">Submit</button>
+</div>
+</form>
+</section>
+
+<!-- FOOTER -->
+<footer class="text-center">
+<p>© 2025 FitLife Gym | All Rights Reserved</p>
+<p>
+<i class="fab fa-facebook me-3"></i>
+<i class="fab fa-instagram me-3"></i>
+<i class="fab fa-twitter"></i>
+</p>
+</footer>
+
+<!-- DEMO PAYMENT SCRIPT -->
+<script>
+function pay(plan,amount){
+  alert(
+    "Payment Successful!\n\n" +
+    "Plan: " + plan + "\n" +
+    "Amount: ₹" + amount + "\n\n" +
+    "Thank you for joining FitLife Gym!"
+  );
+}
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
